@@ -4,15 +4,15 @@ The Homebrew tap for [EzAWS](https://ezaws.app) — a native macOS app for
 managing AWS resources across 23 services.
 
 ```sh
-brew install --cask cuonggt/ezaws/ezaws
-```
-
-or, tapped first:
-
-```sh
 brew tap cuonggt/ezaws
+brew trust cuonggt/ezaws
 brew install --cask ezaws
 ```
+
+The middle step is not optional: Homebrew refuses to load a cask from a tap
+outside its own repositories until you trust it, and says so rather than
+installing anything. To trust this one cask instead of the whole tap, run
+`brew trust --cask cuonggt/ezaws/ezaws`.
 
 macOS 15 (Sequoia) or later, Apple silicon and Intel. Free to download; a
 license unlocks the actions that change an account.
