@@ -1,15 +1,21 @@
 # The Homebrew cask for EzAWS.
 #
-# This file belongs in a tap of its own: a public GitHub repository called
-# homebrew-ezaws, with this file at Casks/ezaws.rb, which makes it
+# This copy is the source of truth, so that bumping it sits beside the release
+# script that makes the disk image it describes. It is published, byte for
+# byte, as Casks/ezaws.rb in https://github.com/cuonggt/homebrew-ezaws, which
+# makes it
 #
 #   brew tap cuonggt/ezaws
+#   brew trust cuonggt/ezaws
 #   brew install --cask ezaws
 #
-# A tap first rather than homebrew-cask itself: there's no notability gate,
-# the whole of it is yours, and it can be submitted upstream later once it
-# has some history. The copy here is the source of truth, so that bumping it
-# sits beside the release script that makes the disk image it describes.
+# The trust step is Homebrew's, not ours: it refuses to load a cask from a tap
+# outside its own repositories until told to, and says so instead of
+# installing anything. Instructions that leave it out install nothing.
+#
+# A tap rather than homebrew-cask itself: there's no notability gate, the whole
+# of it is yours, and it can be submitted upstream later once it has some
+# history.
 #
 # Every release needs version and sha256 changed together. The checksum is of
 # the published disk image, which is byte-for-byte the one the build makes:
