@@ -28,8 +28,8 @@
 # moment the next release went out. The appcast goes on using ezaws_latest,
 # which is what Sparkle wants.
 cask "ezaws" do
-  version "1.30.0"
-  sha256 "69f8ff0182d630f06364beb34877945feed11196e5a258d12006d2949119b37b"
+  version "1.30.1"
+  sha256 "0e268c8b4f9972db6ae23932a55bc7707918d601b3b395e412e9b09dca9742d0"
 
   url "https://ezaws.app/release/osx/#{version}/EzAWS.dmg"
   name "EzAWS"
