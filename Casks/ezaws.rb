@@ -25,11 +25,13 @@
 # url points at the per-version address ezaws-web serves (releases.go), not
 # at /release/osx/ezaws_latest: a cask pins a version to its checksum, and
 # ezaws_latest serves whatever is newest, so the checksum would be wrong the
-# moment the next release went out. The appcast goes on using ezaws_latest,
-# which is what Sparkle wants.
+# moment the next release went out. The appcast pins the same per-version
+# address, for the same reason: Sparkle checks the file it downloads against
+# the signature and length in the item it read, and ezaws_latest would hand
+# an app left on an older update notice the next version's disk image.
 cask "ezaws" do
-  version "1.30.2"
-  sha256 "ceddd340712fb51add9a25d9f52429de0552894d751fdbce6c83d219c017ae6b"
+  version "1.31.0"
+  sha256 "6544dc48fdb98a146bb4d82ab22d495e2f2667c8a2b4bbc35c18112b16ec435a"
 
   url "https://ezaws.app/release/osx/#{version}/EzAWS.dmg"
   name "EzAWS"
