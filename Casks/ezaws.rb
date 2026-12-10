@@ -30,8 +30,8 @@
 # the signature and length in the item it read, and ezaws_latest would hand
 # an app left on an older update notice the next version's disk image.
 cask "ezaws" do
-  version "1.34.0"
-  sha256 "393934e37bdc855697705320f455a4d1d59dadca2491fb605ca03006de682e6e"
+  version "1.34.1"
+  sha256 "04c77aad8f96340221797f029b3683bed2b1b5f3bca6fe8e146cf2aa50baec5c"
 
   url "https://ezaws.app/release/osx/#{version}/EzAWS.dmg"
   name "EzAWS"
